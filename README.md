@@ -1,5 +1,9 @@
 # Send KOReader Screenshots with LocalSend
 
+**Version 1.2**
+Fixed an issue where the keyboard could intercept touches while sending a screenshot through LocalSend. The device selector and other transfer dialogs now appear above the keyboard, allowing you to select a device or cancel without hiding it first.
+
+
 **Version 1.1.2**
 
 This patch adds a **Send via LocalSend** button to KOReader’s screenshot dialog. Send the PNG you just captured directly to a phone, tablet, or computer running LocalSend.
